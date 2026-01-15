@@ -72,6 +72,7 @@ adminOuNon:etat
 render()
 {
 return(<div>
+    bonjour
 <table>
 <tr>
 <td>Nom</td>
